@@ -248,7 +248,7 @@
     "husky": "^9.1.7",
     "jsvat": "2.5.4",
     "nif-v1": "npm:nif-dni-nie-cif-validation@1.0.11",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.1",
     "size-limit": "^14.1.0",
     "spain-id": "1.1.14",
     "stdnum": "^1.12.6",
