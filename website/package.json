@@ -22,21 +22,21 @@
     "check": "pnpm lint && pnpm typecheck && pnpm build && pnpm check:links && pnpm check:source-links && pnpm check:size && pnpm test:e2e"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@fontsource/inter": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "@fontsource/space-grotesk": "^5.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "nif-dni-nie-cif-validation": "link:..",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
-    "@biomejs/biome": "2.6.8",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^22.20.5",
-    "starlight-links-validator": "^0.27.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "starlight-links-validator": "^0.27.1",
     "starlight-typedoc": "^0.23.3",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
